@@ -1,0 +1,54 @@
+apiVersion: v1
+entries:
+  spartan:
+  - apiVersion: v2
+    appVersion: 0.4.0
+    created: '2026-07-14T06:46:54.148399243Z'
+    description: A Helm chart for Kubernetes
+    digest: 45c70e6ef291a3c4bc2f747fbef069c459afebeb299dfce7d85dd9ab51b0912b
+    name: spartan
+    type: application
+    urls:
+    - https://loanbud-hq.github.io/helm-charts/spartan-0.9.1.tgz
+    version: 0.9.1
+  - apiVersion: v2
+    appVersion: 0.4.0
+    created: '2026-07-11T07:48:43.57927623Z'
+    description: A Helm chart for Kubernetes
+    digest: bcc81df44262299fe9cc63a583ce50beb8324269ead8b7dffd83b7ff4490c0fa
+    name: spartan
+    type: application
+    urls:
+    - https://loanbud-hq.github.io/helm-charts/spartan-0.8.0.tgz
+    version: 0.8.0
+  - apiVersion: v2
+    appVersion: 0.4.0
+    created: '2026-07-09T02:57:07.614527548Z'
+    description: A Helm chart for Kubernetes
+    digest: 2f0a4afe213aba5cd1b38122fed6a670ac957cb239298daae9fe8fb89d592fca
+    name: spartan
+    type: application
+    urls:
+    - https://loanbud-hq.github.io/helm-charts/spartan-0.7.0.tgz
+    version: 0.7.0
+  - apiVersion: v2
+    appVersion: 0.1.22
+    created: '2026-04-04T06:10:31.974730642Z'
+    description: A Helm chart for Kubernetes
+    digest: 893445e0df23318decd98fc252c6efce444142d8829f268d67397f68c53f0592
+    name: spartan
+    type: application
+    urls:
+    - https://loanbud-hq.github.io/helm-charts/spartan-0.1.22.tgz
+    version: 0.1.22
+  - apiVersion: v2
+    appVersion: 0.1.18
+    created: '2025-10-31T13:36:07.249130665Z'
+    description: A Helm chart for Kubernetes
+    digest: 640d8993564fd73bab3f31d7834fd8854e0d63b649164e4f686c8363fb36704f
+    name: spartan
+    type: application
+    urls:
+    - https://loanbud-hq.github.io/helm-charts/spartan-0.1.18.tgz
+    version: 0.1.18
+generated: '2026-12-02T00:53:32Z'

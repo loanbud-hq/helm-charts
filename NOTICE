@@ -1,0 +1,6 @@
+The chart packages in this repository (spartan-*.tgz) are unmodified copies of the
+"spartan" Helm chart published by Spartan Stratos at
+https://github.com/spartan-stratos/helm-charts (license: GPL-3.0, see LICENSE).
+
+The source of each chart is the content of its .tgz package. The SHA-256 digest of
+each package matches the upstream index.yaml at the time it was copied.
